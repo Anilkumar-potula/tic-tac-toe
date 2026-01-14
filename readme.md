@@ -6,7 +6,7 @@ Play the fame here:
 
 ## Game Preview
 
-<p align="center"> 
+<p align="top"> 
   <kbd>
     <a href="https://anilkumar-potula.tic-tac-toe.github.io" target="_blank"><img src="img/preview.png">
   </a>
