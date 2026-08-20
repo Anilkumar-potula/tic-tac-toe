@@ -8,7 +8,7 @@ Play the fame here:
 
 <p align="center"> 
   <kbd>
-    <a href="https://anilkumar-potula.tic-tac-toe.github" target="_blank"><img src="img/preview.png">
+    <a href="https://anilkumar-potula.tic-tac-toe.github.io" target="_blank"><img src="img/preview.png">
   </a>
   </kbd>
 </p>
